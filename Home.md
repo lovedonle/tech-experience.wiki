@@ -1,4 +1,4 @@
-# The steps to setup Robot Framework
+# The steps to setup Robot Framework to API testing
 ## Precondition: python 3.7
 ## pip install robotframework
 ## pip install requests
